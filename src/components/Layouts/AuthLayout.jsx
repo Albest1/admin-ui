@@ -1,0 +1,17 @@
+import React from "react";
+import Logo from "../Elements/Logo";
+
+function AuthLayout(props) {
+  const { children } = props;
+
+  return (
+    <main className="min-h-screen bg-special-mainBg flex justify-center items-center px-4">
+      <div className="w-full max-w-sm">
+        <Logo variant="primary" />
+        {children}
+      </div>
+    </main>
+  );
+}
+
+export default AuthLayout;
